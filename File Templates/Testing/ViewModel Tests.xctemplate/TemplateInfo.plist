@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>AllowedTypes</key>
+    <array>
+        <string>public.swift-source</string>
+    </array>
+    <key>DefaultCompletionName</key>
+    <string>ItemViewModel</string>
+    <key>Description</key>
+    <string>A Swift Testing suite for an @Observable view model. Save it to your test target.</string>
+    <key>Kind</key>
+    <string>Xcode.IDEFoundation.TextSubstitutionFileTemplateKind</string>
+    <key>MainTemplateFile</key>
+    <string>___VARIABLE_productName___Tests.swift</string>
+    <key>Options</key>
+    <array>
+        <dict>
+            <key>Description</key>
+            <string>Only the view model to test, like BookViewModel. Creates BookViewModelTests.</string>
+            <key>Identifier</key>
+            <string>productName</string>
+            <key>Name</key>
+            <string>ViewModel Name:</string>
+            <key>NotPersisted</key>
+            <true/>
+            <key>Required</key>
+            <true/>
+            <key>Type</key>
+            <string>text</string>
+            <key>Default</key>
+            <string>ItemViewModel</string>
+        </dict>
+    </array>
+    <key>SortOrder</key>
+    <string>2</string>
+    <key>Summary</key>
+    <string>Create a Swift Testing suite for a view model.</string>
+    <key>SupportsSwiftPackage</key>
+    <true/>
+</dict>
+</plist>
