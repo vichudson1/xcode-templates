@@ -20,7 +20,7 @@ git clone https://github.com/vichudson1/xcode-templates.git ~/Library/Developer/
 | Swift Types | Singleton | Shared-default class (`.shared`, open `init` for tests). Use sparingly! |
 | SwiftUI | View | SwiftUI `View` with a `#Preview` |
 | SwiftUI | List Detail Create | 3 files: `ListView`, `DetailView`, `CreateView`. Works right away with sample strings |
-| SwiftUI | View + ViewModel | 2 files: type `BookView`, get `BookView` and its `@MainActor @Observable` `BookViewModel` |
+| SwiftUI | View + ViewModel | 2 files: type `Book`, get `BookView` and its `@MainActor @Observable` `BookViewModel`. Check "Create feature folder" to put them in a new `Book` folder |
 | SwiftData | Model | `@Model final class` with extensions, CloudKit-friendly notes |
 | Testing | Test Suite | Swift Testing `@Suite` with a starter `@Test` |
 | Testing | ViewModel Tests | Type `BookViewModel`, get `BookViewModelTests` with a fresh model per test. Save to your test target |

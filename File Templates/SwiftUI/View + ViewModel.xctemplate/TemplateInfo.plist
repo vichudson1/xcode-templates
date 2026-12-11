@@ -7,22 +7,22 @@
         <string>public.swift-source</string>
     </array>
     <key>DefaultCompletionName</key>
-    <string>ItemView</string>
+    <string>Item</string>
     <key>Description</key>
-    <string>A SwiftUI View and its @Observable view model. Next step: add tests with the ViewModel Tests template.</string>
+    <string>A SwiftUI View and its @Observable view model, optionally in a new feature folder. Next step: add tests with the ViewModel Tests template.</string>
     <key>Kind</key>
     <string>Xcode.IDEFoundation.TextSubstitutionFileTemplateKind</string>
     <key>MainTemplateFile</key>
-    <string>___VARIABLE_productName___.swift</string>
+    <string>___VARIABLE_productName___View.swift</string>
     <key>Options</key>
     <array>
         <dict>
             <key>Description</key>
-            <string>The full view name, like BookView. Creates BookView and BookViewModel.</string>
+            <string>The feature name, like Book. Creates BookView and BookViewModel.</string>
             <key>Identifier</key>
             <string>productName</string>
             <key>Name</key>
-            <string>View Name:</string>
+            <string>Feature Name:</string>
             <key>NotPersisted</key>
             <true/>
             <key>Required</key>
@@ -30,7 +30,21 @@
             <key>Type</key>
             <string>text</string>
             <key>Default</key>
-            <string>ItemView</string>
+            <string>Item</string>
+        </dict>
+        <dict>
+            <key>Description</key>
+            <string>Put both files in a new folder named after the feature. Check it when starting a new feature; leave it off when adding a screen to an existing one.</string>
+            <key>Identifier</key>
+            <string>featureFolder</string>
+            <key>Name</key>
+            <string>Create feature folder</string>
+            <key>NotPersisted</key>
+            <true/>
+            <key>Type</key>
+            <string>checkbox</string>
+            <key>Default</key>
+            <string>false</string>
         </dict>
     </array>
     <key>SortOrder</key>
